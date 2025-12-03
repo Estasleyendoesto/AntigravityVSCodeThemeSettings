@@ -1,0 +1,118 @@
+{
+    "python.languageServer": "Default",
+    // EDITOR
+    "editor.fontSize": 18,
+    "editor.lineHeight": 30,
+    "editor.fontFamily": "Inconsolata, Monaco, Consolas, 'Courier New', Courier",
+    "editor.renderLineHighlight": "none",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.matchBrackets": "near",
+    "editor.tokenColorCustomizations": {
+        "[GitHub Dark Default]": {
+            "comments": "#676E95CC",
+            "keywords": "#F07178CC",
+            "strings": "#55a566cc",
+            "functions": "#4a6bb1cc",
+            "variables": "#C3E88DCC",
+            "types": "#82AAFFCC",
+            "textMateRules": [
+                {
+                    "scope": "constant",
+                    "settings": {
+                        "foreground": "#8e44cacc"
+                    }
+                },
+                {
+                    "scope": "variable.other",
+                    "settings": {
+                        "foreground": "#42c9c2cc" // Verde claro para 'table'
+                    }
+                },
+                {
+                    "scope": "keyword.operator",
+                    "settings": {
+                        "foreground": "#b253ffcc" // Verde claro para 'table'
+                    }
+                },
+                {
+                    "scope": "keyword.control",
+                    "settings": {
+                        "foreground": "#ec5960cc", // Verde claro para 'table'
+                        "fontStyle": "bold"
+                    }
+                },
+                {
+                    "scope": "variable.language.self",
+                    "settings": {
+                        "foreground": "#479ac0cc", // Verde claro para 'table'
+                        "fontStyle": "bold"
+                    }
+                }
+            ]
+        },
+        "textMateRules": [
+            {
+                "scope": "variable.parameter",
+                "settings": {
+                    "foreground": "#b9af27e7" // Cambia este color a lo que prefieras
+                }
+            },
+            {
+                "scope": "comment",
+                "settings": {
+                    "fontStyle": "italic" // Opcional: Puedes agregar estilo como italic, bold, etc.
+                }
+            },
+            {
+                "scope": "variable.global",
+                "settings": {
+                    "foreground": "#753daa" // Cambia este color a lo que prefieras
+                }
+            },
+            {
+                "scope": "variable.language.self",
+                "settings": {
+                    "foreground": "#79c0ff"
+                }
+            },
+            {
+                "scope": "entity",
+                "settings": {
+                    "foreground": "#479ac0cc"
+                }
+            }
+        ]
+    },
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.guides.indentation": false,
+    // WORKBENCH
+    "workbench.colorTheme": "GitHub Dark Default",
+    "workbench.editor.tabActionCloseVisibility": false,
+    "workbench.editor.tabSizing": "fixed",
+    "workbench.editor.tabSizingFixedMinWidth": 200,
+    "workbench.tree.indent": 28,
+    "workbench.tree.renderIndentGuides": "none",
+    "workbench.colorCustomizations": {
+        "[GitHub Dark Default]": {
+            "tab.border": "#00000000",
+            "editorGroupHeader.tabsBorder": "#00000000",
+            "sideBar.border": "#00000000",
+            "panel.border": "#00000000",
+            "tab.unfocusedActiveBorderTop": "#00000000",
+            "titleBar.activeBackground": "#01040a",
+            "titleBar.inactiveBackground": "#000102",
+            "editor.background": "#0a0c0f",
+            "editor.foreground": "#d4d4d4e5"
+        }
+    },
+    // IMPORTANTE: Oculta la barra de estado (parte inferior horizontal)
+    "workbench.statusBar.visible": false,
+    // "workbench.activityBar.location": "hidden",
+    // "workbench.sideBar.location": "right",
+    // ---
+    // WINDOW
+    "window.titleBarStyle": "custom",
+    "window.titleSeparator": " · ",
+    "workbench.activityBar.location": "hidden",
+}
